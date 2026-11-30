@@ -93,7 +93,7 @@ The following JSON format will be sent to your endpoint:
   "product": "SMSOTP",
   "status": "DELIVERED",
   "phone": "628123456789",
-  "type":"DELIVERY_STATUS"
+  "type":"DELIVERY_STATUS",
   "timestamp": "2025-08-05T10:15:30Z"
 }
 ```
